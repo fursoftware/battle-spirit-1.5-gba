@@ -32,11 +32,11 @@ You need your own copy of **Digimon Battle Spirit (USA)** for the GBA. **No ROM 
 1. Download the `.bps` file from the [`patch`](patch) folder.
 2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
 3. Choose your original ROM and the patch, then apply it.
-4. Play the new 16 MB ROM in a GBA emulator. It was tested with mGBA.
+4. Play the new 16 MB ROM in a GBA emulator. It was tested with mGBA, and it also runs on a GBA SP with an EZ-Flash Omega Definitive Edition.
 
 If you have Python 3, you can use the included script instead:
 
-    python3 apply_bps.py "Digimon - Battle Spirit (USA).gba" patch/battle-spirit-1.5-gba-v1.0.bps "Battle Spirit 1.5.gba"
+    python3 apply_bps.py "Digimon - Battle Spirit (USA).gba" patch/battle-spirit-1.5-gba-v1.1.bps "Battle Spirit 1.5.gba"
 
 ## Unlocks
 
@@ -52,9 +52,14 @@ Continuing resets your points, and with them the tag you are playing for.
 - Saves from the original GBA game don't carry over.
 - Savestates only work with the version they were made in.
 - For link battles, both players need the same version of this hack.
-- Not tested on real GBA hardware.
+- On flashcarts, set the save type to EEPROM 4 Kbit (512 bytes) if your cart asks. Testing on real hardware has only just begun, so reports are welcome.
 
 Found a bug? Please open an [issue](../../issues) and say which Digimon, stage and difficulty you were playing. A savestate helps a lot.
+
+## Changes
+
+- **v1.1:** Fixed uneven background colour bands on real GBA hardware, in the opening, the VS screen and several stages. Emulators such as mGBA never showed this.
+- **v1.0:** First release.
 
 ## Credits
 
