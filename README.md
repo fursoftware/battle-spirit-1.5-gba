@@ -47,6 +47,14 @@ If you have Python 3, you can use the included script instead:
 Tags are awarded after the unlock check, so a tag you have just won counts from your next clear.
 Continuing resets your points, and with them the tag you are playing for.
 
+### Complete save
+
+Want everything straight away? [`save/complete-save.sav`](save/complete-save.sav) has every Digimon, Digimon Shoot and all the Tamer Tags unlocked.
+
+1. Back up your own save first if you want to keep it, because this one replaces it.
+2. Rename the file to match your patched ROM. For `Battle Spirit 1.5.gba`, that is `Battle Spirit 1.5.sav`.
+3. Put it next to the ROM for mGBA, or in the save folder of your flashcart, then start the game.
+
 ## Good to know
 
 - Saves from the original GBA game don't carry over.
