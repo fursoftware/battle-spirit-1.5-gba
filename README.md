@@ -36,7 +36,7 @@ You need your own copy of **Digimon Battle Spirit (USA)** for the GBA. **No ROM 
 
 If you have Python 3, you can use the included script instead:
 
-    python3 apply_bps.py "Digimon - Battle Spirit (USA).gba" patch/battle-spirit-1.5-gba-v1.1.bps "Battle Spirit 1.5.gba"
+    python3 apply_bps.py "Digimon - Battle Spirit (USA).gba" patch/battle-spirit-1.5-gba-v1.2.bps "Battle Spirit 1.5.gba"
 
 ## Unlocks
 
@@ -66,6 +66,7 @@ Found a bug? Please open an [issue](../../issues) and say which Digimon, stage a
 
 ## Changes
 
+- **v1.2:** The final bosses now look like they do in Ver. 1.5. The colours of ZeedMillenniummon's arena move as they should (they stood still when you reached him by beating Millenniummon) and its greys have the right brightness. Calumon leaves the original small sparkles in Millenniummon's entrance. Colour effects on the stages added from Ver. 1.5 run at the original speed.
 - **v1.1:** Fixed uneven background colour bands on real GBA hardware, in the opening, the VS screen and several stages. Emulators such as mGBA never showed this.
 - **v1.0:** First release.
 
