@@ -65,6 +65,7 @@ Found a bug? Please open an [issue](../../issues) and say which Digimon, stage a
 
 - **fursoftware:** project
 - **Claude (Anthropic):** programming and testing
+- **English version of Ver. 1.5:** Bandai's own English text and graphics, left hidden in the Japanese game and unlocked by the English patch on [The Cutting Room Floor](https://tcrf.net/Digimon_Tamers:_Battle_Spirit_Ver._1.5). If you made that patch, please open an issue so you can be credited by name.
 - **Rad Spyro, Ploaj, theyellafella and bntcrls:** sprite rips on The Spriters Resource, used as reference
 - **mGBA** and **Mednafen**, used for testing and comparison
 
