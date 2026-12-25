@@ -29,7 +29,7 @@ You need your own copy of **Digimon Battle Spirit (USA)** for the GBA. **No ROM 
 | CRC32 | `CEEF2008` |
 | SHA-1 | `2ba954a54dd34b2b450d9ef718eb8a0f570b6549` |
 
-1. Download the `.bps` file from the [`patch`](patch) folder.
+1. Download one `.bps` file from the [`patch`](patch) folder: the normal version, or the [Romaji version](#romaji-version).
 2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
 3. Choose your original ROM and the patch, then apply it.
 4. Play the new 16 MB ROM in a GBA emulator. It was tested with mGBA, and it also runs on a GBA SP with an EZ-Flash Omega Definitive Edition.
@@ -37,6 +37,20 @@ You need your own copy of **Digimon Battle Spirit (USA)** for the GBA. **No ROM 
 If you have Python 3, you can use the included script instead:
 
     python3 apply_bps.py "Digimon - Battle Spirit (USA).gba" patch/battle-spirit-1.5-gba-v1.2.bps "Battle Spirit 1.5.gba"
+
+### Romaji version
+
+`battle-spirit-1.5-gba-v1.2-romaji.bps` is the same game with the Digimon's original names instead of the localized ones.
+Apply it to the original ROM, not on top of the normal patch.
+
+| Normal version | Romaji version |
+|---|---|
+| Veemon | V-mon |
+| Sukamon | Scumon |
+| Gatomon | Tailmon |
+| Millenniummon | Millenniumon |
+
+The other names are spelled the same in both. Saves work in either version.
 
 ## Unlocks
 
@@ -59,7 +73,7 @@ Want everything straight away? [`save/complete-save.sav`](save/complete-save.sav
 
 - Saves from the original GBA game don't carry over.
 - Savestates only work with the version they were made in.
-- For link battles, both players need the same version of this hack.
+- For link battles, both players need the same version number of this hack. The normal and Romaji versions of v1.2 can play each other.
 - On flashcarts, set the save type to EEPROM 4 Kbit (512 bytes) if your cart asks. Testing on real hardware has only just begun, so reports are welcome.
 
 Found a bug? Please open an [issue](../../issues) and say which Digimon, stage and difficulty you were playing. A savestate helps a lot.
